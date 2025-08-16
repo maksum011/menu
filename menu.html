@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - Kedai Khas Palu</title>
+  <style>
+    /* ====== STYLE UMUM ====== */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: url(kayuu.jpg) no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      text-align: center;
+    }
+
+    header {
+      padding: 40px 20px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin: 0;
+      color: #fff8f0;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+    }
+
+    header p {
+      font-size: 1.1em;
+      color: #f5e3d6;
+    }
+
+    header nav a {
+      display: inline-block;
+      margin-top: 15px;
+      text-decoration: none;
+      background: linear-gradient(45deg, #ff4d00, #ff8800);
+      padding: 10px 20px;
+      border-radius: 30px;
+      color: #fff;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    header nav a:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    }
+
+    main {
+      padding: 20px;
+    }
+
+    /* ====== STYLE HALAMAN MENU ====== */
+    #menu-makanan h2, 
+    #menu-minuman h2 {
+      color: #fff8f0;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+      margin-bottom: 20px;
+      font-size: 1.8em;
+    }
+
+    /* Grid menu */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      padding: 20px;
+    }
+
+    /* Item menu */
+    .menu-item {
+      background-color: rgba(255, 255, 255, 0.9);
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-align: left;
+    }
+
+    .menu-item:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 20px rgba(0,0,0,0.4);
+    }
+
+    /* Gambar menu */
+    .menu-item img {
+      width: 100%;
+      height: 270px;
+      object-fit: cover;
+    }
+
+    /* Nama menu */
+    .menu-item h3 {
+      margin: 15px;
+      font-size: 1.3em;
+      color: #ff4d00;
+    }
+
+    /* Deskripsi menu */
+    .menu-item p {
+      margin: 0 15px 15px;
+      color: #333;
+      font-size: 0.95em;
+      line-height: 1.5;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 20px;
+      font-size: 0.9em;
+      background: rgba(0, 0, 0, 0.5);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Menu Kedai Khas Palu</h1>
+    <p>Pilihan makanan & minuman terbaik khas Palu</p>
+    <nav>
+      <a href="index.html">← Kembali ke Beranda</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Bagian Menu Makanan ===== -->
+    <section id="menu-makanan">
+      <h2>🍲 Menu Makanan</h2>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <img src="binte.jpg" alt="Binte">
+          <button class="btn-pesan"> <a href="//wa.me/6281244914446?text=Halo%20Kedai%20Khas%20Palu,%20Saya%20ingin%20memesan%20Binte" target="_blank">
+                📲 Pesan Sekarang </a></button>
+          <h3>Binte (Makanan Khas Palu)</h3>
+          <h3>Rp 10.000</h3>
+          <p>Binte khas Palu, juga dikenal sebagai milu siram atau binte biluhuta, 
+            adalah hidangan sup jagung yang kaya rasa, khas Sulawesi Tengah. 
+            Ciri khasnya adalah penggunaan jagung muda yang dimasak dengan berbagai 
+            bahan seperti ikan (cakalang atau tuna), serta bumbu rempah yang memberikan 
+            cita rasa manis, pedas, dan gurih</p>
+        </div>
+        <div class="menu-item">
+          <img src="kaledo.jpg" alt="kaledo">
+          <button class="btn-pesan"><a href="//wa.me/6281244914446?text=Halo%20Kedai%20Khas%20Palu,%20Saya%20ingin%20memesan%20Kale'do" target="_blank">
+                📲 Pesan Sekarang </a></button>
+          <h3>Kale'do (Makanan Khas Palu)</h3>
+          <h3>Rp 45.000</h3>
+          <p>Kaledo adalah makanan khas Palu, Sulawesi Tengah, berupa sup kaki sapi 
+            atau lembu yang kaya rasa dan unik. Ciri khasnya adalah kuah bening dengan 
+            rasa segar dan sedikit asam, serta penggunaan asam jawa dan sambal sebagai pelengkap. 
+            Kaledo juga terkenal dengan cara makannya yang unik, yaitu dengan menyedot sumsum 
+            tulang kaki sapi menggunakan sedotan</p>
+        </div>
+                <div class="menu-item">
+          <img src="nasi goreng.jpg" alt="Nasi Goreng">
+          <button class="btn-pesan"> <a href="//wa.me/6281244914446?text=Halo%20Kedai%20Khas%20Palu,%20Saya%20ingin%20memesan%20Nasi%20Goreng" target="_blank">
+                📲 Pesan Sekarang </a></button>
+          <h3>Nasi Goreng</h3>
+          <h3>Rp 10.000</h3>
+          <p>Nasi goreng adalah hidangan nasi yang digoreng dengan bumbu dan bahan tambahan, 
+            dan merupakan makanan yang sangat populer di Indonesia. Nasi goreng bisa dibuat 
+            dengan berbagai macam bumbu dan bahan, sehingga menciptakan berbagai variasi rasa dan gaya.</p>
+        </div>
+                <div class="menu-item">
+          <img src="SOP UBI.jpg" alt="SOP UBI">
+          <button class="btn-pesan"> <a href="https://wa.me/6281244914446">📲 Pesan Sekarang </a></button>
+          <h3>Sop Ubi</h3>
+          <h3>Rp 10.000</h3>
+          <p>Sop ubi adalah hidangan berkuah yang menggunakan singkong (ubi) sebagai pengganti nasi, 
+            disajikan bersama sayuran, dan kuah kaldu gurih yang kaya rempah. 
+            Ubi direbus hingga empuk, lalu disiram kuah panas, ditambah irisan seledri, daun bawang, 
+            dan taburan bawang goreng, menciptakan rasa hangat dan mengenyangkan, cocok dinikmati saat 
+            cuaca dingin atau sebagai menu sarapan</p>
+        </div>
+                <div class="menu-item">
+          <img src="MIE GORENG.jpg" alt="MIE GORENG">
+          <button class="btn-pesan"> <a href="https://wa.me/6281244914446">📲 Pesan Sekarang </a></button>
+          <h3>MIe Goreng</h3>
+          <h3>Rp 10.000</h3>
+          <p>Mie goreng dengan campuran sawi dan irisan bakso adalah hidangan sederhana namun lezat 
+            yang terbuat dari mie yang ditumis bersama bumbu seperti bawang putih, bawang merah, 
+            dan kecap manis, lalu ditambahkan potongan sawi segar dan irisan bakso sebagai pelengkap.</p>
+
+        </div>
+                <div class="menu-item">
+          <img src="SOTO AYAM.jpg" alt="SOTO AYAM">
+          <button class="btn-pesan"> <a href="https://wa.me/6281244914446">📲 Pesan Sekarang </a></button>
+          <h3>Soto Ayam</h3>
+          <h3>Rp 10.000</h3>
+          <p>Soto ayam adalah hidangan berkuah khas Indonesia yang terbuat dari potongan 
+            daging ayam yang direbus dengan bumbu rempah seperti kunyit, serai, lengkuas, 
+            dan daun jeruk, menghasilkan kuah berwarna kuning yang harum dan gurih. 
+            Biasanya disajikan dengan pelengkap seperti bihun, telur rebus, kentang, tauge, 
+            seledri, bawang goreng, serta perasan jeruk nipis, dan disantap bersama nasi atau 
+            lontong, menjadikannya makanan hangat dan menyehatkan</p>
+        </div>
+                <div class="menu-item">
+          <img src="GADO GADO.jpg" alt="GADO GADO">
+          <button class="btn-pesan"> <a href="https://wa.me/6281244914446">📲 Pesan Sekarang </a></button>
+          <h3>Gado-gado</h3>
+          <h3>Rp 12.000</h3>
+          <p>Gado-gado adalah salad khas Indonesia yang terdiri dari aneka sayuran rebus seperti 
+            kacang panjang, kangkung, kentang, tauge, dan kol, ditambah pelengkap seperti tahu, 
+            tempe, telur rebus, dan lontong, lalu disiram dengan bumbu kacang yang gurih dan sedikit manis.</p>
+        </div>
+                <div class="menu-item">
+          <img src="GORENGAN.jpg" alt="GORENGAN">
+          <button class="btn-pesan"> <a href="https://wa.me/6281244914446">📲 Pesan Sekarang </a></button>
+          <h3>Ubi Goreng & Sanggara Peppe</h3>
+          <h3>Rp 10.000</h3>
+          <p>Ubi goreng adalah camilan sederhana yang dibuat dari potongan ubi yang digoreng 
+            hingga bagian luar berwarna keemasan dan renyah, sementara bagian dalamnya tetap 
+            lembut dan manis alami. Sementara itu, sanggara peppe adalah hidangan tradisional 
+            khas Bugis-Makassar berupa pisang kepok yang direbus, kemudian dipipihkan</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Bagian Menu Minuman ===== -->
+    <section id="menu-minuman">
+      <h2>🥤 Menu Minuman</h2>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <img src="ori.jpg" alt="ori">
+          <button class="btn-pesan"> <a href="https://wa.me/6281244914446">📲 Pesan Sekarang </a></button>
+          <h3>Coklat Ori</h3>
+          <h3>Rp 10.000</h3>
+         
+        </div>
+        <div class="menu-item">
+          <img src="milk.jpg" alt="milk">
+          <button class="btn-pesan"> <a href="https://wa.me/6281244914446">📲 Pesan Sekarang </a></button>
+          <h3>Coklat Milk</h3>
+          <h3>Rp 10.000</h3>
+         
+        </div>
+                <div class="menu-item">
+          <img src="OREO.jpg" alt="OREO">
+          <button class="btn-pesan"> <a href="https://wa.me/6281244914446">📲 Pesan Sekarang </a></button>
+          <h3>Coklat Oreo</h3>
+          <h3>Rp 10.000</h3>
+          
+        </div>
+                <div class="menu-item">
+          <img src="VANILA.jpg" alt="VANILA">
+          <button class="btn-pesan"> <a href="https://wa.me/6281244914446">📲 Pesan Sekarang </a></button>
+          <h3>Vanila</h3>
+          <h3>Rp 10.000</h3>
+         
+        </div>
+                <div class="menu-item">
+          <img src="CAPCINO.jpg" alt="CAPCINO">
+          <button class="btn-pesan"> <a href="https://wa.me/6281244914446">📲 Pesan Sekarang </a></button>
+          <h3>CAPPUCINO</h3>
+          <h3>Rp 10.000</h3>
+         
+        </div>
+                <div class="menu-item">
+          <img src="TARO.jpg" alt="TARO">
+         <button class="btn-pesan"> <a href="https://wa.me/6281244914446">📲 Pesan Sekarang </a></button>
+          <h3>Taro</h3>
+          <h3>Rp 10.000</h3>
+         
+        </div>
+                <div class="menu-item">
+          <img src="GREEN TEA.jpg" alt="GREEN TEA">
+          <button class="btn-pesan"> <a href="https://wa.me/6281244914446">📲 Pesan Sekarang </a></button>
+          <h3>Green Tea</h3>
+          <h3>Rp 10.000</h3>
+
+        </div>
+                <div class="menu-item">
+          <img src="es teh.jpg" alt="es teh">
+          <button class="btn-pesan"> <a href="https://wa.me/6281244914446">📲 Pesan Sekarang </a></button>
+          <h3>Es Teh</h3>
+          <h3>Rp 5.000</h3>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="tahun"></span> Kedai Khas Palu. Semua hak dilindungi.</p>
+  </footer>
+
+  <script>
+    document.getElementById('tahun').textContent = new Date().getFullYear();
+  </script>
+
+  <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kedai Khas Palu - Menu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff6f0;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: orange;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        .menu-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .menu-item {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+            width: 250px;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .menu-item img {
+            max-width: 100%;
+            border-radius: 8px;
+        }
+
+        .menu-item h3 {
+            margin: 10px 0 5px;
+            color: #ff6600;
+        }
+
+        .menu-item p {
+            font-size: 14px;
+            color: #555;
+        }
+
+        .btn-pesan {
+            display: inline-block;
+            background-color: #25D366;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: bold;
+            text-decoration: none;
+            margin-top: 10px;
+            transition: background 0.3s ease;
+        }
+
+        .btn-pesan:hover {
+            background-color: #1ebe5b;
+        }
+    </style>
+    
+
+</body>
+</html>

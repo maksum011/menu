@@ -1,0 +1,77 @@
+/* ====== Style untuk Kedai Khas Palu ====== */
+
+/* Reset dasar */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: url('kayu.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: #fff;
+  text-align: center;
+}
+
+/* Header */
+header {
+  padding: 50px 20px 20px;
+}
+
+header h1 {
+  font-size: 3em;
+  margin: 0;
+  color: #ffffff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+header p {
+  font-size: 1.2em;
+  color: #ffffff;
+}
+
+main section {
+  margin: 40px auto;
+  max-width: 500px;
+  background-color: rgba(201, 60, 0, 0.9); 
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+main h2 {
+  font-size: 2em;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+/* Tombol navigasi */
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+nav a {
+  text-decoration: none;
+  background: linear-gradient(45deg, #ff4d00, #ff8800);
+  padding: 12px 25px;
+  border-radius: 30px;
+  color: #fff;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+nav a:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Footer */
+footer {
+  margin-top: 40px;
+  padding: 20px;
+  font-size: 0.9em;
+  background: rgba(0, 0, 0, 0.5);
+}

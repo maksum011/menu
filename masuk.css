@@ -1,0 +1,54 @@
+/* ====== STYLE HALAMAN MENU ====== */
+
+/* Judul section */
+#menu-makanan h2, 
+#menu-minuman h2 {
+  color: #fff8f0;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+  margin-bottom: 20px;
+}
+
+/* Grid menu */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 20px;
+}
+
+/* Item menu */
+.menu-item {
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: left;
+}
+
+.menu-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.4);
+}
+
+/* Gambar menu */
+.menu-item img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Nama menu */
+.menu-item h3 {
+  margin: 15px;
+  font-size: 1.3em;
+  color: #ff4d00;
+}
+
+/* Deskripsi menu */
+.menu-item p {
+  margin: 0 15px 15px;
+  color: #333;
+  font-size: 0.95em;
+  line-height: 1.5;
+}
